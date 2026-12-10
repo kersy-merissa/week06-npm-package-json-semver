@@ -1,0 +1,36 @@
+{
+  "name": "notes-cli",
+  "version": "1.0.0",
+  "description": "A tiny command-line notes app - Week 6 Day 5 classwork",
+  "main": "src/notes.js",
+  "scripts": {
+    "start": "node bin/notes.js",
+    "dev": "node --watch bin/notes.js list",
+    "format": "prettier --write ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kersy-merissa/week06-npm-package-json-semver.git"
+  },
+  "keywords": [],
+  "author": "Merissa",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/kersy-merissa/week06-npm-package-json-semver/issues"
+  },
+  "homepage": "https://github.com/kersy-merissa/week06-npm-package-json-semver#readme",
+  "bin": {
+    "notes": "./bin/notes.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true,
+  "dependencies": {
+    "chalk": "^6.0.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
+  }
+}
